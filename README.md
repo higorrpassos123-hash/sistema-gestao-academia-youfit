@@ -3,7 +3,7 @@ Projeto desenvolvido em Python com integração ao banco de dados MySQL.
 
 ## Autores
 - Higor Rocha e Passos
-- Nome Completo do Colega
+- Luiz Arthur Lobo Gusmão de Araújo
 
 ## Como executar
 1. Inicie o servidor MySQL e execute o arquivo `banco.sql` para criar o banco de dados e os planos iniciais.
