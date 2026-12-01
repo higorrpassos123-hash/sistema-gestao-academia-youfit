@@ -1,10 +1,9 @@
 # Sistema de Gestão de Academia Youfit
+Projeto desenvolvido em Python com integração ao banco de dados MySQL.
 
 ## Autores
 - Higor Rocha e Passos
 - Nome Completo do Colega
-
-Projeto desenvolvido em Python com integração ao banco de dados MySQL.
 
 ## Como executar
 1. Inicie o servidor MySQL e execute o arquivo `banco.sql` para criar o banco de dados e os planos iniciais.
