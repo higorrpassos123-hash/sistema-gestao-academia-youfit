@@ -39,9 +39,7 @@ def sair_sistema():
     sys.exit()
 
 
-# ==========================================
-# ÁREA DO ALUNO
-# ==========================================
+
 def menu_aluno_logado(aluno):
     while True:
         id_aluno, nome, email, cpf, nome_plano = aluno
@@ -238,9 +236,7 @@ def fluxo_aluno():
             pausar()
 
 
-# ==========================================
-# ÁREA DO PROFESSOR
-# ==========================================
+
 def menu_professor_logado(professor):
     id_professor, nome, especialidade, email, cpf = professor
 
@@ -446,14 +442,12 @@ def fluxo_professor():
             pausar()
 
 
-# ==========================================
-# MENU PRINCIPAL
-# ==========================================
+
 def menu_principal():
     while True:
         limpar_tela()
         print("=========================================")
-        print(" SISTEMA DE GESTÃO - ACADEMIA")
+        print(" SISTEMA DE GESTÃO - ACADEMIA YOUFIT")
         print("=========================================")
         print("[1] Aluno")
         print("[2] Professor")
