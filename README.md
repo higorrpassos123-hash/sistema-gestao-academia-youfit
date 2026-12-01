@@ -1,5 +1,9 @@
 # Sistema de Gestão de Academia Youfit
 
+## Autores
+- Higor Rocha e Passos
+- Nome Completo do Colega
+
 Projeto desenvolvido em Python com integração ao banco de dados MySQL.
 
 ## Como executar
